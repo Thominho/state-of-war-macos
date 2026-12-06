@@ -9,6 +9,7 @@
 [![Wine](https://img.shields.io/badge/Wine-11.0-8B0000?logo=wine&logoColor=white)](https://www.winehq.org/)
 [![Steam](https://img.shields.io/badge/Steam-App%20748040-1b2838?logo=steam&logoColor=white)](https://store.steampowered.com/app/748040/)
 [![Licence: MIT](https://img.shields.io/badge/Licence-MIT-green.svg)](LICENSE)
+[![GitHub stars](https://img.shields.io/github/stars/Thominho/state-of-war-macos?style=social)](https://github.com/Thominho/state-of-war-macos/stargazers)
 
 [Rychlý start](#rychlý-start) · [Co to opravuje](#co-to-opravuje) · [Jak to funguje](#jak-to-funguje) · [Řešení problémů](#řešení-problémů) · [English](README.md)
 
