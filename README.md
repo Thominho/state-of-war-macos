@@ -2,7 +2,7 @@
 
 # State of War on macOS · Apple Silicon
 
-**Play _State of War_ and _State of War: Warmonger_ (蓝色警戒, Steam) natively-feeling on an M1 / M2 / M3 / M4 Mac — with Wine and the Windows Steam client, no CrossOver, no Parallels, no virtual machine.**
+**Play _State of War_ and _State of War: Warmonger_ (蓝色警戒, Steam) on an M1 / M2 / M3 / M4 Mac — with Wine and the Windows Steam client, no CrossOver, no Parallels, no virtual machine.**
 
 [![macOS](https://img.shields.io/badge/macOS-14%2B-000000?logo=apple&logoColor=white)](#requirements)
 [![Apple Silicon](https://img.shields.io/badge/Apple%20Silicon-M1%E2%80%93M4-555555?logo=apple&logoColor=white)](#requirements)
@@ -77,7 +77,7 @@ Each of these problems shows up when you run the Steam version under plain Wine 
 ## How it works
 
 ```mermaid
-flowchart LR
+flowchart TD
     A["State of War.app"] --> B["launch.sh"]
     B --> C["Windows Steam client<br/>(Wine, -silent)"]
     C --> D["State of War.exe"]

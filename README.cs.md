@@ -77,7 +77,7 @@ Každý z těchto problémů se objeví, když steamovou verzi pustíš v čist�
 ## Jak to funguje
 
 ```mermaid
-flowchart LR
+flowchart TD
     A["State of War.app"] --> B["launch.sh"]
     B --> C["Windows klient Steamu<br/>(Wine, -silent)"]
     C --> D["State of War.exe"]
