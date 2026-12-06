@@ -170,6 +170,12 @@ sudo rm -rf /Library/Frameworks/GStreamer.framework
 
 **A jiné hry ve Wine?** Spouštěče jsou obecné (`launch.sh <AppID> <exe> <Název>`) a opravy Steamu pomůžou jakékoli Windows hře ze Steamu ve Wine na macOS.
 
+## ⭐ Pomohlo ti to?
+
+Pokud ti díky tomu State of War na Macu jede, **dej repozitáři hvězdičku**. Pomůžeš tím ostatním hráčům s Macem ho najít. Díky! 🙏
+
+Narazil jsi na problém, nebo ti to běží na jiném Macu? [Založ issue](https://github.com/Thominho/state-of-war-macos/issues), každá zpětná vazba se hodí.
+
 ## Poděkování a licence
 
 - Tento repozitář: [MIT](LICENSE)

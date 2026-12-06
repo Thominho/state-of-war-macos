@@ -170,6 +170,12 @@ sudo rm -rf /Library/Frameworks/GStreamer.framework
 
 **Other Wine games?** The launchers are generic (`launch.sh <AppID> <exe> <Name>`), and the Steam fixes help any Windows Steam game in Wine on macOS.
 
+## ⭐ Did it help?
+
+If this got State of War running on your Mac, please **give the repo a star** — it helps other Mac players find it. Thank you! 🙏
+
+Ran into a problem, or got it working on another Mac? [Open an issue](https://github.com/Thominho/state-of-war-macos/issues) — feedback is very welcome.
+
 ## Credits & licenses
 
 - This repository: [MIT](LICENSE)
